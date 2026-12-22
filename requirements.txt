@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+dotenv
+python-dotenv
+langchain
+langchain-core
+langchain-google-genai

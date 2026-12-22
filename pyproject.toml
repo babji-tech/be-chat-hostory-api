@@ -1,0 +1,15 @@
+[project]
+name = "langchain-memory-ex1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.168.4",
+    "langchain>=1.7.1",
+    "langchain-core>=1.9.6",
+    "langchain-google-genai>=4.6.1",
+    "python-dotenv>=1.2.4",
+    "uvicorn>=0.58.0",
+]
